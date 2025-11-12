@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>baewear</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="items/pagodnapagodnapagodnakoh.png">
+  <style>
+
+    .site-header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: rgba(120, 119, 119, 0.142);
+      z-index: 1000;  
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);  
+      transition: top 0.3s ease-in-out; 
+    }
+
+    body {
+      padding-top: 80px;
+    }
+    .cat-row{margin:24px 0 40px}
+    .cat-title{text-transform:lowercase;margin:8px 0 12px;padding-left:8px}
+    .scroller{position:relative}
+    .scroller .track{display:flex;gap:26px;overflow-x:auto;padding:12px 48px;scroll-behavior:smooth}
+    .scroller .track > a{flex:0 0 220px}
+    .scroller-btn{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;background:white;box-shadow:0 2px 6px rgba(0,0,0,0.1);cursor:pointer}
+    .scroller-btn.left{left:2px}
+    .scroller-btn.right{right:2px}
+  .scroller .track::-webkit-scrollbar{display:none}
+    .grid > a,
+    .scroller .track > a {
+      text-decoration: none;
+      color: inherit;
+    }
+    .grid > a:hover,
+    .scroller .track > a:hover {
+      text-decoration: none;
+    }
+  .cat-title { text-decoration: none; color: inherit; cursor: default; }
+  </style>
+</head>
+<body>
+  <div class="site-bg" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <form class="search" onsubmit="return false;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" placeholder="search our store" />
+      </form>
+
+      <div class="brand-and-nav">
+        <h1 class="brand">baewear</h1>
+
+        <nav class="main-nav" id="mainNav">
+          <a class="nav-link" href="index.html">home</a>
+          <a class="nav-link" href="about.html">about us</a>
+          <button class="nav-link nav-toggle" data-key="categories" aria-expanded="false">categories</button>
+          <div id="navMenu" class="nav-menu" hidden>
+            <div class="menu-inner" id="menuInner"></div>
+          </div>
+        </nav>
+      </div>
+
+      <div class="actions">
+        <a class="icon-btn" href="customer-service.html" aria-label="Customer service">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 1 18 0"></path><path d="M7 12v5a2 2 0 0 0 2 2h2"></path><path d="M17 12v3a2 2 0 0 1-2 2h-1"></path>
+          </svg>
+        </a>
+        <a class="icon-btn" href="login.html" aria-label="Account">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </a>
+         <a href="cart.html" class="icon-btn" aria-label="Cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 2l3 3h6l3-3"></path><path d="M6 2l-2 6v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-2-6"></path>
+          </svg>
+        </a>
+        </button>
+      </div>
+    </div>
+  </header>
+
+   <main class="content">
+    <section id="arrivals" class="arrivals">
+      <div class="crumbs" id="crumbs"><a href="#">home</a> <span>›</span> <span></span></div>
+
+      
+
+      <div class="grid">
+    
+    <a href="product.html?productId=1">
+      <article class="item" data-gender="women" data-cat="pants" data-sale="true">
+            <div class="photo" data-front="items/betty-back.png" data-back="items/betty-front.png" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Betty Boop Oversized Pants</h3><div class="price">₱999</div></div>
+          </article>
+        </a>
+
+        
+        <a href="product.html?productId=2">
+            <article class="item" data-gender="women" data-cat="skirts" data-sale="true">
+            <div class="photo" data-front="items/skirt-back.png" data-back="items/skirt-front.png" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Mini Denim Skirt</h3><div class="price">₱1050</div></div>
+          </article>
+        </a>
+
+        
+    <a href="product.html?productId=3">
+      <article class="item" data-gender="men" data-cat="pants" data-sale="true">
+            <div class="photo" data-front="items/male-back.png" data-back="items/male-front.png" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Men's Washed Loose Wide Leg Jeans</h3><div class="price">₱1040</div></div>
+          </article>
+        </a>
+
+        
+        <a href="product.html?productId=4">
+            <article class="item" data-gender="women" data-cat="pants">
+            <div class="photo" data-front="items/leopants-back.png" data-back="items/leopants-front.png" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Leopard Print Denim Jeans</h3><div class="price">₱799</div></div>
+          </article>
+        </a>
+
+        
+    <a href="product.html?productId=5">
+      <article class="item" data-gender="male" data-cat="pants">
+            <div class="photo" data-front="items/pantanga-back.png" data-back="items/pantanga-front.png" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Waist Pocket Wide Leg Loose Casual Sweatpants</h3><div class="price">₱950</div></div>
+          </article>
+        </a>
+
+    
+    <a href="product.html?productId=6">
+      <article class="item" data-gender="women" data-cat="tops" data-sale="true">
+            <div class="photo" data-front="items/sandu-back.png" data-back="items/sandu-front.png" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Retro Y2K Sexy Halter Patchwork Faux Fur Cross Letter Print Bodycon Camisole</h3><div class="price">₱350</div></div>
+          </article>
+        </a>
+
+        
+        <a href="product.html?productId=7">
+            <article class="item" data-gender="men" data-cat="tops">
+            <div class="photo" data-front="items/damit-front.png" data-back="items/damit-back.png" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Men's White Cropped Boxy Vintage T-Shirt, Summer.</h3><div class="price">₱399</div></div>
+          </article>
+        </a>
+
+    
+    <a href="product.html?productId=8">
+      <article class="item" data-gender="women" data-cat="tops" data-sale="true">
+            <div class="photo" data-front="items/bstar.jpg" data-back="items/fstar.jpg" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">A unique halter top designed with layered, frayed denim stars. It’s the perfect blend of cute and edgy.</h3><div class="price">₱680</div></div>
+          </article>
+        </a>
+
+        
+        <a href="product.html?productId=9">
+            <article class="item" data-gender="women" data-cat="tops">
+            <div class="photo" data-front="items/bgray.jpg" data-back="items/fgray.jpg" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Trendy short-sleeve crop top featuring double layers, bow ties, and a halter strap.</h3><div class="price">₱280</div></div>
+          </article>
+        </a>
+
+        
+    <a href="product.html?productId=10">
+      <article class="item" data-gender="both" data-cat="pants">
+            <div class="photo" data-front="items/BLACK.jpg" data-back="items/FBLACK.jpg" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Vintage-inspired baggy denim pants with oversized fit, contrast stitching, and side pockets.</h3><div class="price">₱2200</div></div>
+          </article>
+        </a>
+
+        
+    <a href="product.html?productId=11">
+      <article class="item" data-gender="women" data-cat="pants">
+            <div class="photo" data-front="items/ANGAS.jpg" data-back="items/FANGAS.jpg" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Loose-fit black cargo pants with multiple pockets, metal rings, and straps.</h3><div class="price">₱1600</div></div>
+          </article>
+        </a>
+
+        
+        <a href="product.html?productId=12">
+            <article class="item" data-gender="women" data-cat="tops">
+            <div class="photo" data-front="items/back.jpg" data-back="items/front.jpg" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Trendy short-sleeve crop top featuring double layers, bow ties, and a halter strap.</h3><div class="price">₱399</div></div>
+          </article>
+        </a>
+
+        
+        <a href="product.html?productId=13">
+            <article class="item" data-gender="women" data-cat="pants">
+            <div class="photo" data-front="items/fpants.jpg" data-back="items/bpants.jpg" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">High-waist denim pants with distressed star patch design.</h3><div class="price">₱999</div></div>
+          </article>
+        </a>
+
+        
+        <a href="product.html?productId=14">
+            <article class="item" data-gender="women" data-cat="pants">
+            <div class="photo" data-front="items/BROWN.jpg" data-back="items/FBROWN.jpg" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Washed loose-fit pants with plaid wrap skirt detail, perfect for Y2K grunge streetwear vibes and effortless cool style.</h3><div class="price">₱2200</div></div>
+          </article>
+        </a>
+
+        
+        <a href="product.html?productId=15">
+            <article class="item" data-gender="men" data-cat="tops">
+            <div class="photo" data-front="items/BCHIN.jpg" data-back=
+            
+            "items/FCHIN.jpg" data-speed="0s"></div>
+            <div class="meta"><span class="pill">pre-order</span><h3 class="name">Casual button-up top with bold graphic faces and pink paint splash details.</h3><div class="price">₱399</div></div>
+          </article>
+        </a>
+      </div>
+    </section>
+  </main>
+
+<script>
+  let lastScrollTop = 0;
+  window.onscroll = function () {
+    const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+    const header = document.querySelector('.site-header');
+    if (currentScroll > lastScrollTop) {
+      header.style.top = "-80px";
+    } else {
+      header.style.top = "0";
+    }
+    lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+  };
+</script>
+
+<script>
+(function() {
+  const hero = document.querySelector('.hero-full');
+  const src = hero?.getAttribute('data-hero');
+  if (src) document.documentElement.style.setProperty('--hero-image', `url(${src})`);
+})();
+
+(function() {
+  const MENUS = { categories: ["sale", "men", "women"] };
+  const nav = document.getElementById('mainNav');
+  const menu = document.getElementById('navMenu');
+  const inner = document.getElementById('menuInner');
+  const crumbs = document.getElementById('crumbs');
+  const items = document.querySelectorAll('.grid > a');
+
+  const categorySections = document.createElement('div');
+  categorySections.id = 'categorySections';
+  categorySections.style.display = 'none';
+  crumbs.parentNode.insertBefore(categorySections, crumbs.nextSibling);
+
+  let openKey = null;
+  let currentGender = null;
+  let currentSub = 'all';
+
+  function matchGender(genderAttr, currentGender, isSale = false) {
+    if (isSale) return true;
+    if (!currentGender || currentGender === 'both') return true;
+    const attr = (genderAttr || '').toLowerCase();
+    const gender = currentGender.toLowerCase();
+    return attr === 'both' || attr.split(/\s+/).includes(gender);
+  }
+
+  function render(list) {
+    inner.innerHTML = list.map(t => `<a href="#" data-val="${t}">${t}</a>`).join("");
+  }
+
+  function positionUnder(btn) {
+    const navRect = nav.getBoundingClientRect();
+    const b = btn.getBoundingClientRect();
+    const center = b.left - navRect.left + b.width / 2;
+    menu.style.left = `${center}px`;
+  }
+
+  function closeAll() {
+    menu.hidden = true;
+    openKey = null;
+    nav.querySelectorAll('.nav-toggle').forEach(b => b.setAttribute('aria-expanded', 'false'));
+  }
+
+  let hoverTimeout;
+  nav.querySelectorAll('.nav-toggle').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      const key = btn.dataset.key;
+      const isSame = openKey === key && !menu.hidden;
+      closeAll();
+      if (!isSame) {
+        render(MENUS[key]);
+        positionUnder(btn);
+        btn.setAttribute('aria-expanded', 'true');
+        menu.hidden = false;
+        openKey = key;
+      }
+    });
+    btn.addEventListener('mouseenter', () => {
+      clearTimeout(hoverTimeout);
+      const key = btn.dataset.key;
+      render(MENUS[key]);
+      positionUnder(btn);
+      btn.setAttribute('aria-expanded', 'true');
+      menu.hidden = false;
+      openKey = key;
+    });
+    btn.addEventListener('mouseleave', () => {
+      hoverTimeout = setTimeout(() => closeAll(), 220);
+    });
+  });
+
+  menu.addEventListener('mouseenter', () => clearTimeout(hoverTimeout));
+  menu.addEventListener('mouseleave', () => { hoverTimeout = setTimeout(() => closeAll(), 220); });
+
+  inner.addEventListener('click', e => {
+    const a = e.target.closest('a[data-val]');
+    if (!a) return;
+    e.preventDefault();
+    const val = a.dataset.val;
+    handleMenuChoice(val);
+    closeAll();
+  });
+
+  window.addEventListener('resize', () => {
+    if (!menu.hidden && openKey) {
+      const btn = nav.querySelector(`.nav-toggle[data-key="${openKey}"]`);
+      if (btn) positionUnder(btn);
+    }
+  });
+  document.addEventListener('click', closeAll);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
+
+  function renderCategorySections(choice) {
+    const subs = ['pants', 'skirts', 'tops'];
+    categorySections.innerHTML = '';
+
+    subs.forEach(sub => {
+      const matches = Array.from(items).filter(a => {
+        const art = a.querySelector('.item');
+        if (!art) return false;
+        const gender = (art.dataset.gender || '').toLowerCase();
+        const cat = (art.dataset.cat || '').toLowerCase();
+        const isSale = (choice === 'sale');
+        const saleMatch = !isSale || (String(art.dataset.sale || '').toLowerCase() === 'true');
+        const matchGenderKey = (currentGender && currentGender !== 'both') ? currentGender : choice;
+        const genderMatch = matchGender(gender, matchGenderKey, isSale);
+        return cat === sub && genderMatch && saleMatch;
+      });
+
+      if (matches.length === 0) return;
+
+      const row = document.createElement('section');
+      row.className = 'cat-row';
+      const title = document.createElement('span');
+      title.className = 'cat-title';
+      title.textContent = sub;
+      row.appendChild(title);
+
+      const scroller = document.createElement('div');
+      scroller.className = 'scroller';
+      const left = document.createElement('button');
+      left.className = 'scroller-btn left';
+      left.innerHTML = '‹';
+      const right = document.createElement('button');
+      right.className = 'scroller-btn right';
+      right.innerHTML = '›';
+      const track = document.createElement('div');
+      track.className = 'track';
+
+      matches.forEach(a => {
+        const clone = a.cloneNode(true);
+        const photo = clone.querySelector('.photo');
+        if (photo) {
+          const f = photo.dataset.front, b = photo.dataset.back, s = photo.dataset.speed;
+          if (f) photo.style.setProperty('--front-image', `url(${f})`);
+          if (b) photo.style.setProperty('--back-image', `url(${b})`);
+          if (s) photo.style.setProperty('--swap-speed', s);
+        }
+        track.appendChild(clone);
+      });
+
+      scroller.appendChild(left);
+      scroller.appendChild(track);
+      scroller.appendChild(right);
+      row.appendChild(scroller);
+      categorySections.appendChild(row);
+
+      left.addEventListener('click', () => track.scrollBy({ left: -300, behavior: 'smooth' }));
+      right.addEventListener('click', () => track.scrollBy({ left: 300, behavior: 'smooth' }));
+    });
+  }
+
+  function handleMenuChoice(choice) {
+    currentSub = 'all';
+    const grid = document.querySelector('.grid');
+
+    if (choice === 'women' || choice === 'men' || choice === 'sale') {
+      currentGender = choice === 'sale' ? 'both' : choice;
+      crumbs.innerHTML = `<a href="index.html">home</a> <span>›</span> <span>${choice}</span>`;
+      renderCategorySections(choice);
+      categorySections.style.display = '';
+      grid.style.display = 'none';
+    } else {
+      currentGender = null;
+      crumbs.innerHTML = `<a href="index.html">home</a> <span>›</span> <span>${choice}</span>`;
+      categorySections.style.display = 'none';
+      grid.style.display = '';
+      filterItems();
+    }
+  }
+
+  function filterItems() {
+    items.forEach(anchor => {
+      const article = anchor.querySelector('.item');
+      const genderAttr = article?.dataset.gender || '';
+      const catAttr = (article?.dataset.cat || '').toLowerCase();
+
+      let genderMatch = matchGender(genderAttr, currentGender);
+      let subMatch = true;
+      if (currentSub && currentSub !== 'all') {
+        subMatch = catAttr === currentSub;
+      }
+
+      anchor.style.display = (genderMatch && subMatch) ? '' : 'none';
+    });
+  }
+
+  window._catFilter = { filterItems, handleMenuChoice };
+})();
+
+(function() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const cat = params.get('category');
+    if (!cat) return;
+    const val = decodeURIComponent(cat).toLowerCase();
+
+    let attempts = 0;
+    const tryApply = () => {
+      attempts++;
+      if (window._catFilter && typeof window._catFilter.handleMenuChoice === 'function') {
+        window._catFilter.handleMenuChoice(val);
+        return;
+      }
+      if (attempts < 50) setTimeout(tryApply, 100);
+    };
+    tryApply();
+  } catch (e) {}
+})();
+
+document.querySelectorAll('.photo').forEach(el => {
+  const f = el.dataset.front, b = el.dataset.back, s = el.dataset.speed;
+  if (f) el.style.setProperty('--front-image', `url(${f})`);
+  if (b) el.style.setProperty('--back-image', `url(${b})`);
+  if (s) el.style.setProperty('--swap-speed', s);
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  const saleItems = document.querySelectorAll('.item[data-sale="true"]');
+
+  saleItems.forEach(item => {
+    const priceEl = item.querySelector('.price');
+    if (!priceEl) return;
+
+    const originalPriceText = priceEl.textContent.trim().replace(/[₱,]/g, '');
+    const originalPrice = parseFloat(originalPriceText);
+    if (isNaN(originalPrice)) return;
+
+    const discountedPrice = Math.round(originalPrice * 0.65);
+    priceEl.innerHTML = `
+      <span style="text-decoration: line-through; color: #888; margin-right: 6px;">
+        ₱${originalPrice.toLocaleString()}
+      </span>
+      <span style="color: #d32f2f; font-weight: 600;">
+        ₱${discountedPrice.toLocaleString()}
+      </span>
+    `;
+  });
+
+  const preOrderIds = ["2", "7", "9"];
+  document.querySelectorAll('.grid > a').forEach(anchor => {
+    const href = anchor.getAttribute('href') || "";
+    const idMatch = href.match(/productId=(\d+)/);
+    const id = idMatch ? idMatch[1] : null;
+    const pill = anchor.querySelector('.pill');
+    if (!preOrderIds.includes(id) && pill) {
+      pill.remove(); 
+    }
+  });
+});
+</script>
+
+
+</body>
+</html>
